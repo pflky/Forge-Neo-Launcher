@@ -32,11 +32,13 @@ Forge log lines appear in the embedded console. Generation progress shows there 
 
 ## System tray (optional)
 
+In the same folder as the program, right click to open a CMD window and paste this command:
+
 ```bat
 pip install pystray Pillow
 ```
 
-Then use **⬇ Tray** or enable **Minimize to tray on start**.
+Then run Forge Neo Launcher and you can use **⬇ Tray** or enable **Minimize to tray on start**.
 
 ## Config
 
