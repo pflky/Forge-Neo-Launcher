@@ -3,7 +3,7 @@
 
 # Nebula Forge Neo Launcher
 
-Standalone nebula-themed GUI launcher for **Stable Diffusion WebUI Forge Neo**.
+Standalone Nebula themed GUI launcher for **Stable Diffusion WebUI Forge Neo**.
 
 The Forge console runs **inside** this window — no separate terminal.
 
