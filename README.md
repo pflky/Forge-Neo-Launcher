@@ -44,7 +44,7 @@ Then run Forge Neo Launcher and you can use **⬇ Tray** or enable **Minimize to
 
 `nebula_launcher_config.json` is created next to the launcher (path, args, preferences, geometry).
 
-## Behaviour notes
+## Behavior notes
 
 - Uses `venv\Scripts\python.exe -u launch.py …` when a venv is present
 - Sets `VIRTUAL_ENV` / PATH like activating the venv
