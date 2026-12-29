@@ -8,11 +8,7 @@ The Forge console runs **inside** this window — no separate terminal.
 
 ## Setup
 
-1. Copy these files into your Forge Neo root (next to `launch.py`):
-
-   - `NebulaForgeLauncher.pyw`
-   - `nebula_icon.ico` (taskbar icon)
-   - `favicon-32x32.png` (fallback / tray)
+1. Copy the files into your Forge Neo root (next to `launch.py`):
 
 2. Double-click `NebulaForgeLauncher.pyw`.
 
