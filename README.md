@@ -18,7 +18,7 @@ The Forge console runs **inside** this window — no separate terminal.
 
 3. Confirm the folder path, set `COMMANDLINE_ARGS` (e.g. `--uv --port 7860`), click **▶ Start**.
 
-Forge log lines appear in the embedded console. Generation progress shows there as well when the console is minimized.
+Forge log lines appear in the embedded console. Generation progress shows there as well when the console is hidden.
 
 ## Icons
 
