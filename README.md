@@ -1,4 +1,5 @@
-<img width="916" height="552" alt="image" src="https://github.com/user-attachments/assets/f01be601-1f7b-4830-9951-95c48b154385" />
+<img width="920" height="552" alt="image" src="https://github.com/user-attachments/assets/b69bd28b-df49-4f52-ac21-5bd969ce6f3f" />
+
 
 
 # Nebula Forge Neo Launcher
