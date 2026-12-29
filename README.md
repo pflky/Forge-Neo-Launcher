@@ -32,7 +32,7 @@ Forge log lines appear in the embedded console. Generation progress shows there 
 
 ## System tray (optional)
 
-In the same folder as the program, right click to open a CMD window and paste this command:
+To enable system tray functionality, go to to the same folder as the program, right click to open a CMD window and run this command:
 
 ```bat
 pip install pystray Pillow
