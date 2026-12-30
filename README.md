@@ -39,6 +39,11 @@ Then run Forge Neo Launcher and you can use **⬇ Tray** or enable **Minimize to
 
 `ForgeLauncher.config` is created next to the launcher (path, args, preferences, geometry).
 
+## Update Forge
+
+<img width="762" height="592" alt="image" src="https://github.com/user-attachments/assets/e129da39-3984-4d0e-884d-41d4c0f55143" />
+
+
 ## Behavior notes
 
 - Uses `venv\Scripts\python.exe -u launch.py …` when a venv is present
