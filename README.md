@@ -39,7 +39,7 @@ Then run Forge Neo Launcher and you can use **⬇ Tray** or enable **Minimize to
 
 `ForgeLauncher.config` is created next to the launcher (path, args, preferences, geometry).
 
-## Update Forge
+## Updating Forge
 
 Simple option that takes the latest commit of Forge, downloads it, and replaces any existing files. After updating with this feature, if you encounter any issues it may be necessary for the user to manually delete the `/venv` folder and `ui-config.json` and `config.json` files from Forge's root folder, then starting Forge so install from scratch. This may not always be necessary, but some Forge updates can be big enough to cause bugs if a fresh install isn't done. This is not a pervasive update mechanism, it is merely a simple and quick one that works most of the time.
 
