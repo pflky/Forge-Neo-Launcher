@@ -1,4 +1,4 @@
-<img width="896" height="552" alt="image" src="https://github.com/user-attachments/assets/7e8e3703-1f2c-4cd9-8a81-58ed1da97bbc" />
+<img width="762" height="592" alt="image" src="https://github.com/user-attachments/assets/1ff80e85-e3b7-403d-a248-51429fbf4533" />
 
 # Nebula Forge Neo Launcher
 
@@ -37,7 +37,7 @@ Then run Forge Neo Launcher and you can use **⬇ Tray** or enable **Minimize to
 
 ## Config
 
-`nebula_launcher_config.json` is created next to the launcher (path, args, preferences, geometry).
+`ForgeLauncher.config` is created next to the launcher (path, args, preferences, geometry).
 
 ## Behavior notes
 
