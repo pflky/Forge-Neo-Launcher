@@ -2,7 +2,7 @@
 
 # Nebula Forge Neo Launcher
 
-Standalone Nebula themed GUI launcher for **Stable Diffusion WebUI Forge Neo**.
+Standalone themed GUI launcher for **Stable Diffusion WebUI Forge Neo**.
 
 The Forge console runs **inside** this window — no separate terminal.
 
@@ -10,7 +10,7 @@ The Forge console runs **inside** this window — no separate terminal.
 
 1. Copy the files into your Forge Neo root (next to `launch.py`):
 
-2. Double-click `NebulaForgeLauncher.pyw`.
+2. Double-click `ForgeLauncher.pyw`.
 
 3. Confirm the folder path, set `COMMANDLINE_ARGS` (e.g. `--uv --port 7860`), click **▶ Start**.
 
