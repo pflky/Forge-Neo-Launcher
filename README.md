@@ -33,13 +33,14 @@ The Forge process runs **inside** this window — no separate terminal. Layout, 
 - **Python 3.10+** (the same install you use for Forge is fine)
 - Forge Neo folder with `launch.py` (and preferably a `venv`)
 
-Optional (system tray):
+## System tray (optional)
 
+To enable system tray functionality, go to to the same folder as the program, right click to open a CMD window and run this command:
 ```bat
 pip install pystray Pillow
 ```
+Then run Forge Neo Launcher and you can use ⬇ Tray or enable Minimize to tray on start.
 
----
 
 ## Setup
 
