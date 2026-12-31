@@ -1,12 +1,12 @@
 # Forge Neo Launcher
 
-A standalone, themed GUI launcher for **[Stable Diffusion WebUI Forge Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)**.
-
-The Forge process runs **inside** this window — no separate terminal. Layout, colors, and fonts follow a Nebula-inspired design with additional theme presets and full customization.
-
 <p align="center">
   <img width="762" alt="Forge Neo Launcher" src="https://github.com/user-attachments/assets/1ff80e85-e3b7-403d-a248-51429fbf4533" />
 </p>
+
+A standalone, themed GUI launcher for **[Stable Diffusion WebUI Forge Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)**.
+
+The Forge process runs **inside** this window — no separate terminal. Layout, colors, and fonts follow a Nebula-inspired design with additional theme presets and user customization options.
 
 ---
 
