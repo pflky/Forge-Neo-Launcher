@@ -137,7 +137,6 @@ After installing `pystray` and `Pillow`:
 - Sets `VIRTUAL_ENV` / `PATH` like an activated venv  
 - `PYTHONUNBUFFERED=1` with a non-blocking pipe reader so the log stays live  
 - **Stop** ends the full process tree (`taskkill /T` on Windows)  
-- WebUI **Restart** from inside Forge is detected so the launcher does not stay stuck in a stopped state or open an extra browser tab on reload  
 - Console right-click: **Clear console**, **Copy console to clipboard**  
 - Text fields support themed cut / copy / paste / select all / undo
 
