@@ -91,7 +91,8 @@ Use **Update Forge** (main window or system tray). The dialog shows the latest G
 After installing `pystray` and `Pillow`:
 
 - Use the **Tray** button, or enable **Minimize to tray on launch**
-- Tray menu: Start, Stop, Restart, Open WebUI, Update Forge, Quit  
+- Tray menu: Start, Stop, Restart, Open WebUI, Update Forge, Quit
+  
   Unavailable actions are dimmed based on whether Forge is running
 
 ---
