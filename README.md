@@ -67,6 +67,11 @@ Default args:
 
 ## Updating Forge
 
+<p align="center">
+  <img width="762" alt="Update Forge dialog" src="https://github.com/user-attachments/assets/a27f9dae-b91f-4d0c-86c9-92ffa2708567" />
+</p>
+
+
 Use **Update Forge** (main window or system tray). The dialog shows the latest GitHub commit when online.
 
 | Option | What it does |
@@ -78,10 +83,6 @@ Use **Update Forge** (main window or system tray). The dialog shows the latest G
 
 1. Manually delete the `venv` folder and `config.json` / `ui-config.json` if needed, then start Forge so it can recreate a clean environment.
 2. Check that installed **extensions** are compatible with the current Forge Neo version.
-
-<p align="center">
-  <img width="762" alt="Update Forge dialog" src="https://github.com/user-attachments/assets/a27f9dae-b91f-4d0c-86c9-92ffa2708567" />
-</p>
 
 ---
 
