@@ -41,11 +41,10 @@ Then run Forge Neo Launcher and you can use **⬇ Tray** or enable **Minimize to
 
 ## Updating Forge
 
-Simple option that takes the latest commit of Forge, downloads it, and replaces any existing files. After updating with this feature, if you encounter any issues it may be necessary for the user to manually delete the `/venv` folder and `ui-config.json` and `config.json` files from Forge's root folder, then starting Forge so install from scratch. This may not always be necessary, but some Forge updates can be big enough to cause bugs if a fresh install isn't done. 
+After updating with the Quick Update feature, if you encounter any issues it may be necessary for the user to manually delete the `/venv` folder and `ui-config.json` and `config.json` files from Forge's root folder, then start Forge so it can setup a fresh venv. This may not always be necessary, but some Forge updates can be big enough to cause bugs if a fresh install isn't done. The Clean install & Backup option is not entirely a clean install, in that it simply copies the latest Forge commit over existing files, but also deletes the venv and renames config files with a .backup extension so you do not lose any potential settings you may want to reference for when adjusting the settings on thr clean install. Both options don't touch extensions or models folders (other than copying what would be in Forge's Github files), so it's a pretty safe system for updating Forge. If still having issues after using any of these update options, ensure that your installed extensions are compatible with Forge.
 
-This is not a pervasive update mechanism, it is merely a simple and quick one. This feature was limited because I didn't want a possibility for the user to lose important files if the program somehow crashed in the process of making changes to the install. 
+<img width="762" height="592" alt="image" src="https://github.com/user-attachments/assets/a27f9dae-b91f-4d0c-86c9-92ffa2708567" />
 
-<img width="762" height="592" alt="image" src="https://github.com/user-attachments/assets/e129da39-3984-4d0e-884d-41d4c0f55143" />
 
 
 ## Behavior notes
