@@ -1,7 +1,7 @@
 # Forge Neo Launcher
 
 <p align="center">
-  <img width="762" alt="Forge Neo Launcher" src="https://github.com/user-attachments/assets/1ff80e85-e3b7-403d-a248-51429fbf4533" />
+  <img width="762" height="592" alt="image" src="https://github.com/user-attachments/assets/2f904613-b810-4860-9d89-9c4ec48c88fe" />
 </p>
 
 A standalone, themed GUI launcher for **[Stable Diffusion WebUI Forge Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)**.
